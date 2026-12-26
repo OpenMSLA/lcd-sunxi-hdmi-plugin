@@ -1,0 +1,110 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build debug",
+            "detail": "Build Rust application",
+            "type": "shell",
+            "command": "cargo build --release",
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": [
+                "$rustc"
+            ],
+            "runOptions": {
+                "reevaluateOnRerun": true
+            },
+            "options": {
+                "statusbar": {
+                    "label": "$(build) Build debug"
+                }
+            }
+        },
+        {
+            "label": "Build production",
+            "detail": "Build Rust application",
+            "type": "shell",
+            "command": "cargo zigbuild --release --target aarch64-unknown-linux-gnu",
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": [
+                "$rustc"
+            ],
+            "runOptions": {
+                "reevaluateOnRerun": true
+            },
+            "options": {
+                "statusbar": {
+                    "label": "$(build) Build production"
+                }
+            }
+        },
+        {
+            "label": "Test",
+            "detail": "Test Rust application",
+            "type": "shell",
+            "command": "cargo test --workspace --all-features --locked",
+            "group": {
+                "kind": "test",
+                "isDefault": false
+            },
+            "problemMatcher": [
+                "$rustc"
+            ],
+            "runOptions": {
+                "reevaluateOnRerun": true
+            },
+            "options": {
+                "statusbar": {
+                    "label": "$(beaker) Test"
+                }
+            }
+        },
+        {
+            "label": "Clippy",
+            "detail": "Run Clippy Test",
+            "type": "shell",
+            "command": "cargo clippy --workspace --all-features --all-targets --locked -- -D warnings --allow deprecated",
+            "group": {
+                "kind": "test",
+                "isDefault": false
+            },
+            "problemMatcher": [
+                "$rustc"
+            ],
+            "runOptions": {
+                "reevaluateOnRerun": true
+            },
+            "options": {
+                "statusbar": {
+                    "label": "$(sparkle) Clippy"
+                }
+            }
+        },
+        {
+            "label": "Rust fmt",
+            "detail": "Run rust fmt",
+            "type": "shell",
+            "command": "cargo +nightly fmt",
+            "group": {
+                "kind": "test",
+                "isDefault": false
+            },
+            "problemMatcher": [
+                "$rustc"
+            ],
+            "runOptions": {
+                "reevaluateOnRerun": true
+            },
+            "options": {
+                "statusbar": {
+                    "label": "$(sparkle) Rust fmt"
+                }
+            }
+        }
+    ]
+}

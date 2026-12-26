@@ -1,0 +1,16 @@
+[package]
+name = "openmsla_template_plugin"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+msla-plugin-system = { git = "https://github.com/OpenMSLA/msla-core", package = "msla-plugin-system" }
+plugin-macro = { git = "https://github.com/OpenMSLA/msla-core", package = "msla-plugin-macro" }
+
+# Local development things
+#[patch."https://github.com/OpenMSLA/msla-core"]
+#msla-plugin-system = { path = "../../core/crates/plugin" }
+#msla-plugin-macro = { path = "../../core/crates/plugin/plugin_macro" }

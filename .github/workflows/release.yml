@@ -18,7 +18,7 @@ jobs:
           - target: x86_64-unknown-linux-gnu
             glibc: ""
             extension: ".so"
-            prefix: ""
+            prefix: "lib"
 
           - target: aarch64-unknown-linux-gnu
             glibc: ""
@@ -29,11 +29,6 @@ jobs:
             glibc: ".2.17"
             extension: ".so"
             prefix: "lib"
-
-          - target: x86_64-pc-windows-gnu
-            glibc: ""
-            extension: ".dll"
-            prefix: ""
 
     runs-on: ubuntu-latest
 

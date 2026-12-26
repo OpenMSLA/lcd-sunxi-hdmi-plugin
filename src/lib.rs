@@ -32,44 +32,4 @@ mod plugin {
             }
         }
     }
-
-    /*
-    Test plugin feature
-    Will be removed later
-
-    #[plugin_feat(greet)]
-    impl PluginGreet for TemplatePlugin {
-        fn print_greet(&mut self, name: String) {
-            println!(
-                "Hello from {} plugin, {}!",
-                MANIFEST.general_info.plugin_id,
-                name.to_string()
-            )
-        }
-
-        fn print_number(&self, n: u8) {
-            println!("Your number is: {n}")
-        }
-
-        fn return_str(&self) -> String {
-            String::from("Hello")
-        }
-
-        fn return_ok(&self) -> Result<String, PluginError> {
-            Ok(String::from("It's ok!"))
-        }
-
-        fn return_err(&self) -> Result<(), PluginError> {
-            Err(PluginError::new("It's an error :(", PluginErrorKind::Other))
-        }
-
-        fn return_some(&self) -> Option<String> {
-            Some(String::from("Yay! Some!"))
-        }
-
-        fn return_none(&self) -> Option<String> {
-            None
-        }
-    }
-    */
 }

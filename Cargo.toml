@@ -1,5 +1,5 @@
 [package]
-name = "openmsla_template_plugin"
+name = "lcd_sunxi_hdmi_plugin"
 version = "0.1.0"
 edition = "2024"
 
@@ -9,6 +9,8 @@ crate-type = ["cdylib"]
 [dependencies]
 msla-plugin-system = { git = "https://github.com/OpenMSLA/msla-core", package = "msla-plugin-system" }
 plugin-macro = { git = "https://github.com/OpenMSLA/msla-core", package = "msla-plugin-macro" }
+image = "0.25.10"
+memmap2 = "0.9"
 
 # Local development things
 #[patch."https://github.com/OpenMSLA/msla-core"]

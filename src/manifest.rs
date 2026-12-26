@@ -5,7 +5,7 @@ use msla_plugin_system::types::manifest::{GeneralInfo, PluginManifest};
 /// Change it for your plugin
 pub const MANIFEST: PluginManifest = PluginManifest {
     general_info: GeneralInfo {
-        version: 0,
-        plugin_id: "net.openmsla.template_plugin",
+        version: 1,
+        plugin_id: "ru.andcool.lcd_sunxi_hdmi_plugin",
     },
 };

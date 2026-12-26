@@ -583,6 +583,7 @@ dependencies = [
 [[package]]
 name = "msla-plugin-macro"
 version = "0.0.18"
+source = "git+https://github.com/OpenMSLA/msla-core#79b9e3d7223703510f573996ffe10f8014359010"
 dependencies = [
  "convert_case",
  "proc-macro-crate",
@@ -594,6 +595,7 @@ dependencies = [
 [[package]]
 name = "msla-plugin-system"
 version = "0.0.18"
+source = "git+https://github.com/OpenMSLA/msla-core#79b9e3d7223703510f573996ffe10f8014359010"
 dependencies = [
  "anyhow",
  "libloading",

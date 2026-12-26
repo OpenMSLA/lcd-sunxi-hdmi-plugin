@@ -28,7 +28,6 @@ mod plugin {
             PluginInfo {
                 ver: MANIFEST.general_info.version,
                 plugin_id: MANIFEST.general_info.plugin_id.to_string(),
-                plugin_type: MANIFEST.general_info.plugin_type.clone(),
             }
         }
     }

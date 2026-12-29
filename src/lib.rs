@@ -171,6 +171,21 @@ mod plugin {
         }
 
         fn clear_display(&mut self) -> Result<(), PluginError> {
+            let Some(drm) = self.drm.as_mut() else {
+                return Ok(());
+            };
+            if drm.dumb_fb.is_none() {
+                return Ok(());
+            }
+
+            let mut mmap = drm.get_map_framebuffer().map_err(|e| {
+                PluginError::new(
+                    format!("Cannot map DRM framebuffer: {e}"),
+                    PluginErrorKind::Other,
+                )
+            })?;
+
+            mmap.fill(0);
             Ok(())
         }
     }
